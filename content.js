@@ -42,7 +42,7 @@ window.AKADEMY_CONTENT = {
   /* countedUntil to today's date.                                       */
   /* ------------------------------------------------------------------ */
   stats: {
-    girls: 27,
+    girls: 26,
     ageGroups: 2,
     lectures: {
       count: 0,                   // lectures held up to and including countedUntil
@@ -123,6 +123,31 @@ window.AKADEMY_CONTENT = {
       ],
       collaborators: [{ name: "STEM Futures Europe" }],
       registration: { type: "external", url: "https://luma.com/0hk04ejk", label: "Register on Luma" }
+    },
+
+    {
+      id: "new-year-math-day-2026",
+      title: "AKademy New Year Math Day",
+      category: "Festival",
+      date: "2026-12-19",
+      time: "12:00",
+      durationMinutes: 360,
+      mode: "in-person",
+      location: "Neapolis University Pafos",
+      audience: "Everyone: students, parents and friends",
+      cost: "Free",
+      featured: true,
+      summary: "Our first in-person day: talks, round tables with olympiad medallists, a New Year maths game and prizes.",
+      description: "A free New Year maths day at Neapolis University Pafos, in English and open to everyone. Programme: 12:00 Registration · 12:15 Welcome · 12:25 Bingo icebreaker · 12:40 STEM Futures Europe presentation · 12:50 Robotics team 22222 Robobober · 13:00 Maths discovery talk · 13:40 Astrophysics discovery talk · 14:10 Lunch · 15:00 Round table discussion · 16:10 Math game: Shootout (two rounds) · 17:45 Closing ceremony with awards and a group photo.",
+      topics: ["Maths discovery talk", "Astrophysics", "Robotics", "Round tables", "Math game: Shootout", "Prizes"],
+      speakers: [
+        { name: "Philippos", role: "Maths discovery talk" },
+        { name: "Alexandros", role: "Astrophysics discovery talk" },
+        { name: "Angel, Maksim & Chara", role: "Round table discussion" },
+        { name: "Robobober", role: "Robotics team 22222" }
+      ],
+      collaborators: [{ name: "Neapolis University Pafos" }, { name: "STEM Futures Europe" }],
+      registration: { type: "external", url: "https://forms.gle/Y6sAcTCJWryNmoGo9", label: "Register", note: "Registration closes on Friday, 18 December." }
     },
 
     {
